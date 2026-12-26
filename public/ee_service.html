@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Assignment 2 - Elite Estates/Services Page</title>
+    <!-- MAKES THE PAGE FIT PHONE SCREENS INSTEAD OF SHOWING A SHRUNK DESKTOP PAGE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="ee.css">
+    <!-- IMPORT FONT AWESOME LIBRARY FOR THE SERVICE ICONS (SAME AS TEAM PAGE) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<!-- "about-page" REUSES THE SHARED HEADER STYLES, "service-page" IS FOR THIS PAGE'S OWN STYLES -->
+<body class="about-page service-page">
+    <!-- LOGO AND NAVIGATION BAR -->
+    <header class="about-header">
+        <!-- CLICKABLE LOGO CAN RETURN USER TO HOME PAGE -->
+        <a href="ee_home.html" class="about-brand">
+            <img class="about-logo" src="assets/ee_logo.png" alt="Elite Estates logo">
+            <span class="brand-name">
+                Elite Estates
+                <small>Real Estate</small>
+            </span>
+        </a>
+        <!-- NAVIGATION BAR FOR DIFFERENT PAGES, aria-current HIGHLIGHTS THE CURRENT PAGE -->
+        <nav>
+            <a href="ee_about.html">ABOUT US</a>
+            <a href="ee_service.html" aria-current="page">SERVICES</a>
+            <a href="ee_team.html">TEAM MEMBERS</a>
+            <a href="ee_contact.html">CONTACT US</a>
+            <a href="ee_property.html">PROPERTIES</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION: TEXT ON THE LEFT, PICTURE ON THE RIGHT -->
+        <section class="svc-hero">
+            <div class="svc-hero-text">
+                <p class="about-kicker">Our services <span></span></p>
+                <h1>Real Estate,<br>Handled With Care.</h1>
+                <p class="svc-hero-intro">Buying, selling, renting or investing, our team looks after every step so
+                    you can focus on finding your new serenity.</p>
+                <!-- THESE LINKS JUMP DOWN TO THE SECTION WITH THE MATCHING id ON THIS PAGE -->
+                <div class="svc-jump">
+                    <a href="#services">Services</a>
+                    <a href="#fees">Fees</a>
+                    <a href="#estimator">Fee Estimator</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+            <!-- PHOTO BY AHMET COTUR ON PEXELS (SEE REFERENCES IN THE REPORT) -->
+            <div class="svc-hero-image">
+                <img src="assets/villa_infinity_pool.jpg" alt="Modern luxury villa with an infinity pool at sunset">
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION: ONE CARD PER SERVICE, EACH WITH A FONT AWESOME ICON -->
+        <section class="svc-section svc-cream" id="services">
+            <div class="svc-heading">
+                <p class="svc-kicker">What we offer</p>
+                <h2>Our Services</h2>
+                <span class="gold-rule"></span>
+            </div>
+            <div class="svc-grid">
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-home"></i></span>
+                    <h3>Buying</h3>
+                    <p>We find homes that match your budget, lifestyle and preferred area, then guide you through
+                        every offer.</p>
+                </article>
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-tag"></i></span>
+                    <h3>Selling</h3>
+                    <p>We price your property correctly, market it to serious buyers and negotiate the best deal
+                        for you.</p>
+                </article>
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-key"></i></span>
+                    <h3>Renting &amp; Leasing</h3>
+                    <p>We connect tenants and landlords and take care of contracts, viewings and move-in
+                        arrangements.</p>
+                </article>
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-building"></i></span>
+                    <h3>Property Management</h3>
+                    <p>We look after maintenance, rent collection and tenant communication on behalf of owners.</p>
+                </article>
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-line-chart"></i></span>
+                    <h3>Investment Advice</h3>
+                    <p>We share market insight to help investors choose properties with strong long-term value.</p>
+                </article>
+                <article class="svc-card">
+                    <span class="svc-icon"><i class="fa fa-calculator"></i></span>
+                    <h3>Property Valuation</h3>
+                    <p>We give accurate valuations based on current Dubai market prices and recent sales.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- FEES SECTION: TABLE OF WHAT EACH SERVICE COSTS -->
+        <section class="svc-section svc-white" id="fees">
+            <div class="svc-heading">
+                <p class="svc-kicker">Clear pricing</p>
+                <h2>Our Fees</h2>
+                <span class="gold-rule"></span>
+            </div>
+            <table class="svc-table">
+                <caption>Elite Estates service fees</caption>
+                <tr>
+                    <th>Service</th>
+                    <th>Best For</th>
+                    <th>Our Fee</th>
+                </tr>
+                <tr>
+                    <td>Buying</td>
+                    <td>Home buyers and first-time owners</td>
+                    <td>2% of the property price</td>
+                </tr>
+                <tr>
+                    <td>Selling</td>
+                    <td>Owners ready to sell</td>
+                    <td>2% of the selling price</td>
+                </tr>
+                <tr>
+                    <td>Renting &amp; Leasing</td>
+                    <td>Tenants and landlords</td>
+                    <td>5% of the yearly rent</td>
+                </tr>
+                <tr>
+                    <td>Property Management</td>
+                    <td>Owners who rent out their property</td>
+                    <td>8% of the yearly rent</td>
+                </tr>
+                <tr>
+                    <td>Investment Advice</td>
+                    <td>New and experienced investors</td>
+                    <td>AED 1,500 per session</td>
+                </tr>
+                <tr>
+                    <td>Property Valuation</td>
+                    <td>Owners, buyers and banks</td>
+                    <td>AED 3,500 per property</td>
+                </tr>
+                <!-- colspan="3" STRETCHES THIS NOTE ACROSS ALL THREE COLUMNS -->
+                <tr>
+                    <td colspan="3" class="svc-table-note">All fees exclude 5% VAT.</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- FEE ESTIMATOR SECTION: FORM THAT CALCULATES A FEE WITH estimateFee() IN ee_services.js -->
+        <section class="svc-section svc-navy" id="estimator">
+            <div class="svc-estimator">
+                <div class="svc-estimator-text">
+                    <p class="svc-kicker">Plan ahead</p>
+                    <h2>Fee Estimator</h2>
+                    <span class="gold-rule"></span>
+                    <p>Choose a service and enter the property price (or the yearly rent for renting and property
+                        management) to see an estimate of our fee.</p>
+                </div>
+                <!-- "return estimateFee()" RUNS THE CALCULATION, AND BECAUSE THE FUNCTION -->
+                <!-- RETURNS false THE FORM DOES NOT SUBMIT OR RELOAD THE PAGE -->
+                <form class="svc-form" onsubmit="return estimateFee()">
+                    <!-- THE OPTION values (buy, sell, rent, manage) ARE WHAT ee_services.js CHECKS -->
+                    <label for="service_choice">Service</label>
+                    <select id="service_choice" class="svc-input">
+                        <option value="">-- Choose a service --</option>
+                        <option value="buy">Buying (2%)</option>
+                        <option value="sell">Selling (2%)</option>
+                        <option value="rent">Renting &amp; Leasing (5%)</option>
+                        <option value="manage">Property Management (8%)</option>
+                    </select>
+
+                    <label for="property_price">Price or yearly rent (AED)</label>
+                    <input type="number" id="property_price" class="svc-input" placeholder="e.g. 2500000">
+
+                    <input type="submit" class="svc-button" value="Estimate My Fee">
+
+                    <!-- EMPTY UNTIL ee_services.js WRITES THE RESULT HERE (HIDDEN BY ee.css UNTIL THEN) -->
+                    <div id="estimate_result" class="svc-result"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- PROCESS SECTION: ORDERED LIST, NUMBERED 01-04 BY list-style-type IN ee.css -->
+        <section class="svc-section svc-cream">
+            <div class="svc-heading">
+                <p class="svc-kicker">How it works</p>
+                <h2>Our Process</h2>
+                <span class="gold-rule"></span>
+            </div>
+            <ol class="svc-steps">
+                <li>
+                    <h3>Consultation</h3>
+                    <p>We meet to learn about your goals, budget and timeline.</p>
+                </li>
+                <li>
+                    <h3>Property Search</h3>
+                    <p>We shortlist properties or buyers that suit you.</p>
+                </li>
+                <li>
+                    <h3>Viewings</h3>
+                    <p>We arrange visits at times that work for you.</p>
+                </li>
+                <li>
+                    <h3>Closing the Deal</h3>
+                    <p>We handle the paperwork until you get the keys.</p>
+                </li>
+            </ol>
+        </section>
+
+        <!-- FAQ SECTION: CLICKING A QUESTION CALLS toggleAnswer() IN ee_services.js. -->
+        <!-- EACH ANSWER HAS AN id (faq1, faq2...) AND EACH +/- SIGN HAS A MATCHING id (faq1_sign...) -->
+        <!-- SO THE FUNCTION KNOWS WHICH ANSWER TO SHOW OR HIDE -->
+        <section class="svc-section svc-white" id="faq">
+            <div class="svc-heading">
+                <p class="svc-kicker">Good to know</p>
+                <h2>Frequently Asked Questions</h2>
+                <span class="gold-rule"></span>
+            </div>
+            <div class="svc-faq">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleAnswer('faq1')">
+                        Is the first consultation free?
+                        <span id="faq1_sign">+</span>
+                    </button>
+                    <p class="faq-answer" id="faq1">Yes. Your first meeting with our team is free, with no
+                        obligation to use our services.</p>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleAnswer('faq2')">
+                        Which areas of Dubai do you cover?
+                        <span id="faq2_sign">+</span>
+                    </button>
+                    <p class="faq-answer" id="faq2">We work across Dubai, including Dubai Marina, Downtown, Palm
+                        Jumeirah, Business Bay and Dubai Hills.</p>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleAnswer('faq3')">
+                        Can you help buyers living outside the UAE?
+                        <span id="faq3_sign">+</span>
+                    </button>
+                    <p class="faq-answer" id="faq3">Yes. We offer video viewings and guide international buyers
+                        through every step of the purchase.</p>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleAnswer('faq4')">
+                        When do I pay the fee?
+                        <span id="faq4_sign">+</span>
+                    </button>
+                    <p class="faq-answer" id="faq4">Buying, selling and renting fees are only paid once the deal is
+                        completed. Advice and valuation fees are paid at booking.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION: bookConsultation() IN ee_services.js SHOWS A CONFIRM BOX FIRST. -->
+        <!-- OK FOLLOWS THE LINK TO THE CONTACT PAGE, CANCEL STAYS ON THIS PAGE -->
+        <section class="svc-cta">
+            <h2>Not sure which service you need?</h2>
+            <p>Talk to one of our team members and we will point you in the right direction.</p>
+            <a href="ee_contact.html" onclick="return bookConsultation()">Book a Free Consultation</a>
+        </section>
+    </main>
+
+    <footer class="svc-footer">
+        <p>&copy; 2026 Elite Estates. All rights reserved.</p>
+    </footer>
+
+    <!-- CALL FOR SERVICES PAGE FUNCTIONS (LOADED LAST SO THE PAGE APPEARS FIRST) -->
+    <script src="ee_services.js"></script>
+</body>
+
+</html>

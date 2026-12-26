@@ -1,0 +1,1356 @@
+/* UNIVERSAL SELECTOR: APPLIES TO ALL ELEMENTS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO SECTION: WEBPAGE MAIN AREA */
+.hero {
+    width: 100%;
+    height: 100vh;
+    /* Use "linear-gradient" to add a darken background effect. 
+  This will make the text easier to read */
+    background-image: linear-gradient(rgb(0, 0, 0, 0.5), rgba(0, 0, 0, 0.3));
+    position: relative;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* HERO SECTION: ADJUSTED FOR TEAM PAGE */
+.hero_team {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    padding: 0;
+}
+
+/* WEBPAGE NAVIGATION BAR */
+nav {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* WEBPAGE NAVIGATION BAR SECTION LOGO */
+nav .logo {
+    width: 80px;
+}
+
+/* WEBPAGE NAVIGATION BAR LIST */
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    margin-left: 40px;
+}
+
+/* WEBPAGE NAVIGATION BAR LIST ANCHOR/HYPERLINK */
+nav ul li a {
+    text-decoration: none;
+    color: goldenrod;
+    font-size: 17px;
+    font-weight: 525;
+}
+
+/* WEBPAGE NAVIGATION BAR LIST ANCHOR/HYPERLINK */
+nav ul li a:hover {
+    color: #f8f4ec;
+}
+
+/* HOME CONTENT SECTION: CENTER ALL */
+.home_content {
+    text-align: center;
+}
+
+/* HOME CONTENT SECTION HEADER 1 */
+.home_content h1 {
+    font-size: 90px;
+    color: goldenrod;
+    font-weight: 600;
+    transition: 0.5s;
+}
+
+/* HOME CONTENT SECTION HEADER 1 HOVER CHANGES */
+.home_content h1:hover {
+    -webkit-text-stroke: 2px goldenrod;
+    color: transparent;
+}
+
+/* HOME CONTENT SECTION ANCHOR/HYPERLINK */
+.home_content a {
+    text-decoration: none;
+    display: inline-block;
+    color: goldenrod;
+    font-size: 24px;
+    border: 2px solid goldenrod;
+    padding: 14px 70px;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+
+/* BACKGROUND VIDEO FOR HOME PAGE */
+.bkg_video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* TEAM CONTENT SECTION */
+.team_content {
+    width: 100%;
+    height: 93vh;
+    display: flex;
+}
+
+/* MEMBER SECTION: ALLOW TRANSITION BETWEEN EACH MEMBER */
+.member {
+    flex: 1;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+    transition: 0.6s;
+}
+
+/* MEMBER SECTION: ALLOW PICTURE TO EXPAND 
+AND SHRINK WHEN HOVERS OVER */
+.member:hover {
+    flex: 2;
+}
+
+/* MEMBER PICTURE SECTION: GRAY AT DEFAULT */
+.member_pic {
+    position: absolute;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: 1s;
+}
+
+/* MEMBER INFO IS NOT SHOWING AT DEFAULT */
+.member_info {
+    position: absolute;
+    bottom: 10px;
+    text-align: center;
+    width: 100%;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+/* MEMBER SECTION: WHEN HOVERED OVER POPS UP */
+.member:hover .member_info {
+    opacity: 1;
+    bottom: 60px;
+    transition-delay: 0.3s;
+}
+
+/* MEMBER INFO HEADER 2 COLOR CHANGE */
+.member_info h2 {
+    color: goldenrod;
+    background-color: #111a2b;
+}
+
+/* MEMBER INFO HEADER 3 COLOR AND MARGIN CHANGE */
+.member_info h3 {
+    color: #111a2b;
+    background-color: goldenrod;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* MEMBER SOCIAL MEDIA: DEAULT SETTING
+STICKING TO ELITE ESTATES THEME */
+.social_media a {
+    display: inline-block;
+    width: 46px;
+    height: 46px;
+    color: goldenrod;
+    background-color: #111a2b;
+    line-height: 46px;
+    border-radius: 50%;
+    margin: 0 6px;
+    font-size: 25px;
+    transition: 0.3s linear;
+}
+
+/* MEMBER SOCIAL MEDIA: WHEN HOVERED OVER 
+ZOOM IN EFFECT AND COLOR CHANGE  */
+.social_media a:hover {
+    color: #111a2b;
+    background-color: goldenrod;
+    transform: scale(1.3);
+}
+
+.container {
+    background-image:
+        linear-gradient(rgba(10, 20, 40, 0.45),
+            rgba(10, 20, 40, 0.45)), url("pik.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    height: 250px;
+    display: flex;
+    align-items: center;
+    padding: 40px 6%;
+    color: white;
+
+}
+
+.container h1 {
+    font-size: 48px;
+}
+
+.container p {
+    font-size: 18px;
+    max-width: 450px;
+}
+
+.about-content {
+    height: 120px;
+    padding: 16px 6%;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.about-content h3,
+.about-content h1,
+.about-content p {
+    margin: 4px 0;
+}
+
+.left-pic {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 24px 2%;
+}
+
+.about-copy {
+    max-width: 600px;
+}
+
+.about-copy h2 {
+    margin: 0 0 10px;
+}
+
+.about-copy p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.left-pic img {
+    display: block;
+    width: 270px;
+    max-width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+@media (max-width:700px) {
+    .left-pic {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .left-pic img {
+        width: 75%;
+        height: 150px;
+    }
+}
+
+.logo-image {
+    width: 60px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header {
+    background-color: rgb(8, 8, 28);
+    padding: 2px;
+}
+
+.container h2,
+.header h2,
+.header h6 {
+    color: antiquewhite;
+}
+
+.about-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background-color: rgb(8, 8, 28);
+    padding: 8px 2%;
+}
+
+body.about-page {
+    margin: 0;
+}
+
+.about-brand {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 8px;
+    color: antiquewhite;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.about-header nav {
+    display: flex;
+    justify-content: flex-end;
+    flex: 1;
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.about-header nav a {
+    flex-shrink: 0;
+    color: antiquewhite;
+    padding: 10px 12px;
+    text-decoration: none;
+}
+
+.about-header nav a:hover,
+.about-header nav a:focus-visible {
+    color: gold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.about-page {
+    margin: 0;
+    background: #fff;
+    color: #182033;
+    line-height: 1.5;
+}
+
+.about-page *,
+.about-page *::before,
+.about-page *::after {
+    box-sizing: border-box;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3,
+.about-page p {
+    margin-top: 0;
+}
+
+.about-page .content-width {
+    width: calc(100% - 48px);
+    max-width: 1200px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.about-page .about-header {
+    min-height: 64px;
+    justify-content: space-between;
+    gap: 28px;
+    padding: 10px 5%;
+    background: #111a2b;
+    position: relative;
+    z-index: 1000;
+}
+
+.about-page .about-brand {
+    gap: 12px;
+    color: #f8f4ec;
+    font-size: 17px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.about-page .about-logo {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #fff;
+    object-fit: cover;
+}
+
+.about-page .brand-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.about-page .brand-name small {
+    margin-top: 4px;
+    color: #d5c6a5;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.about-page .about-header nav {
+    justify-content: flex-end;
+    gap: 10px;
+    overflow: visible;
+    position: static;
+    width: auto;
+    padding: 0;
+    z-index: auto;
+}
+
+.about-page .about-header nav a {
+    padding: 10px 12px;
+    color: #f8f4ec;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.about-page .about-header nav a:hover,
+.about-page .about-header nav a:focus-visible,
+.about-page .about-header nav a[aria-current="page"] {
+    color: #e4bb64;
+    text-decoration: underline;
+    text-decoration-color: #e4bb64;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+}
+
+.about-page .about-hero {
+    display: flex;
+    min-height: 270px;
+    align-items: center;
+    background-image:
+        linear-gradient(90deg, rgba(13, 24, 43, .9) 0%, rgba(13, 24, 43, .72) 52%, rgba(13, 24, 43, .34) 100%),
+        url("about-dubai-skyline.jpg");
+    background-position: center 48%;
+    background-size: cover;
+    color: #fff;
+}
+
+.about-page .about-hero-inner {
+    width: calc(100% - 48px);
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 34px 0;
+}
+
+.about-page .about-kicker {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 6px;
+    font-size: 12px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.about-page .about-kicker span,
+.about-page .gold-rule {
+    display: block;
+    width: 42px;
+    height: 2px;
+    background: #d4a84e;
+}
+
+.about-page .about-hero h1 {
+    margin-bottom: 4px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.1;
+}
+
+.about-page .about-hero-inner>p:last-child {
+    max-width: 480px;
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.about-page .about-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.about-page .about-intro>img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.65;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.about-page .about-copy h2,
+.about-page .history-intro h2,
+.about-page .commitments-heading h2 {
+    margin-bottom: 7px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 29px;
+    line-height: 1.15;
+}
+
+.about-page .about-copy .gold-rule,
+.about-page .history-intro .gold-rule,
+.about-page .commitments-heading .gold-rule {
+    margin-bottom: 10px;
+}
+
+.about-page .about-copy p {
+    max-width: 580px;
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.about-page .history-panel {
+    display: grid;
+    grid-template-columns: minmax(150px, .72fr) minmax(0, 2.4fr);
+    align-items: center;
+    gap: 24px;
+    margin-top: 4px;
+    padding: 22px;
+    border-radius: 14px;
+    background: #f2f1ef;
+}
+
+.about-page .history-intro {
+    padding-right: 20px;
+    border-right: 1px solid #d5a74c;
+}
+
+.about-page .history-intro h2 {
+    font-size: 26px;
+}
+
+.about-page .history-intro p,
+.about-page .milestones p {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.about-page .milestones {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 28px 0 0;
+    list-style: none;
+}
+
+.about-page .milestones::before {
+    position: absolute;
+    top: 9px;
+    right: 12.5%;
+    left: 12.5%;
+    height: 2px;
+    background: #c99537;
+    content: "";
+}
+
+.about-page .milestones li {
+    position: relative;
+    text-align: center;
+}
+
+.about-page .milestones li::before {
+    position: absolute;
+    top: -25px;
+    left: calc(50% - 7px);
+    width: 14px;
+    height: 14px;
+    border: 3px solid #f2f1ef;
+    border-radius: 50%;
+    background: #bd8730;
+    box-shadow: 0 0 0 1px #bd8730;
+    content: "";
+}
+
+.about-page .milestone-year {
+    display: block;
+    margin-bottom: 2px;
+    font-weight: bold;
+}
+
+.about-page .milestones h3 {
+    margin-bottom: 3px;
+    font-size: 14px;
+}
+
+.about-page .mission-vision {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    padding-top: 18px;
+    padding-bottom: 24px;
+}
+
+.about-page .statement-card {
+    min-height: 165px;
+    padding: 23px 26px;
+    border-radius: 12px;
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+}
+
+.about-page .mission-card {
+    background-image: linear-gradient(90deg, rgba(13, 24, 43, .94), rgba(13, 24, 43, .42)), url("about-dubai-skyline.jpg");
+}
+
+.about-page .vision-card {
+    background-image: linear-gradient(90deg, rgba(13, 24, 43, .92), rgba(13, 24, 43, .38)), url("about-dubai-marina.jpg");
+}
+
+.about-page .statement-label {
+    margin-bottom: 4px;
+    color: #f0c66f;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.about-page .statement-card h2 {
+    max-width: 360px;
+    margin-bottom: 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+}
+
+.about-page .statement-card>p:last-child {
+    max-width: 470px;
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.about-page .commitments {
+    display: grid;
+    grid-template-columns: 1.1fr repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: stretch;
+    padding-bottom: 26px;
+}
+
+.about-page .commitments-heading {
+    padding: 4px 8px 4px 0;
+}
+
+.about-page .commitments-heading p {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.about-page .commitment-card {
+    min-height: 130px;
+    padding: 17px;
+    border: 1px solid #e8e4dc;
+    border-radius: 12px;
+    background: #f7f6f4;
+}
+
+.about-page .commitment-number {
+    display: block;
+    margin-bottom: 6px;
+    color: #b7812e;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.about-page .commitment-card h3 {
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.about-page .commitment-card p {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+@media (max-width:850px) {
+    .about-page .about-header {
+        flex-wrap: wrap;
+        gap: 8px 20px;
+    }
+
+    .about-page .about-header nav {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .about-page .history-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page .history-intro {
+        padding: 0 0 12px;
+        border-right: 0;
+        border-bottom: 1px solid #d5a74c;
+    }
+
+    .about-page .commitments {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width:600px) {
+    .about-page .about-header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .about-page .about-header nav {
+        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .about-page .about-header nav a {
+        padding: 8px 10px;
+    }
+
+    .about-page .about-hero {
+        min-height: 230px;
+    }
+
+    .about-page .about-intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 18px;
+        padding-bottom: 18px;
+    }
+
+    .about-page .history-panel {
+        padding: 18px;
+    }
+
+    .about-page .milestones {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 32px;
+    }
+
+    .about-page .milestones::before {
+        display: none;
+    }
+
+    .about-page .milestones li::before {
+        top: -17px;
+    }
+
+    .about-page .mission-vision,
+    .about-page .commitments {
+        grid-template-columns: 1fr;
+    }
+
+    .about-page .statement-card {
+        min-height: 150px;
+    }
+
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#contactForm button {
+    background: #111a2b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+#contactForm button:hover {
+    background: goldenrod;
+    color: #111a2b;
+}
+
+.message-card {
+    border: 1px solid #e8e4dc;
+    border-radius: 12px;
+    background: #f7f6f4;
+    padding: 18px;
+}
+
+.message-card h3 {
+    color: #b7812e;
+    margin-bottom: 10px;
+}
+
+.message-card p {
+    margin-bottom: 8px;
+}
+
+.message-card small {
+    color: gray;
+}
+
+
+/* =====================================================
+   SERVICES PAGE (ee_service.html)
+   EVERY RULE STARTS WITH ".service-page" (THE CLASS ON <body>)
+   SO THESE STYLES ONLY AFFECT THE SERVICES PAGE.
+   SAME COLOURS AS THE REST OF THE SITE: NAVY #111a2b,
+   GOLD goldenrod AND CREAM #f8f4ec
+   ===================================================== */
+
+body.service-page {
+    background-color: #f8f4ec;
+}
+
+
+/* HERO: GRID WITH TWO EQUAL COLUMNS, TEXT ON THE LEFT AND PICTURE ON THE RIGHT */
+.service-page .svc-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 460px;
+    background-color: #111a2b;
+    color: #f8f4ec;
+}
+
+/* FLEX COLUMN SO THE HERO TEXT SITS IN THE MIDDLE VERTICALLY */
+.service-page .svc-hero-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 50px 6% 50px 10%;
+}
+
+.service-page .svc-hero h1 {
+    margin-bottom: 14px;
+    color: goldenrod;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 50px;
+    line-height: 1.1;
+}
+
+.service-page .svc-hero-intro {
+    max-width: 440px;
+    font-size: 16px;
+}
+
+/* object-fit: cover CROPS THE PHOTO TO FILL ITS HALF INSTEAD OF STRETCHING IT */
+.service-page .svc-hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* JUMP LINKS: ROW OF PILL-SHAPED GOLD BUTTONS THAT WRAP ON SMALL SCREENS */
+.service-page .svc-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.service-page .svc-jump a {
+    padding: 8px 20px;
+    border: 1px solid goldenrod;
+    border-radius: 50px;
+    color: goldenrod;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* HOVER FILLS THE BUTTON GOLD */
+.service-page .svc-jump a:hover {
+    background-color: goldenrod;
+    color: #111a2b;
+}
+
+
+/* SHARED SPACING AND BACKGROUND COLOURS FOR EACH SECTION */
+.service-page .svc-section {
+    padding: 60px 8%;
+}
+
+.service-page .svc-cream {
+    background-color: #f8f4ec;
+}
+
+.service-page .svc-white {
+    background-color: #ffffff;
+}
+
+.service-page .svc-navy {
+    background-color: #111a2b;
+    color: #f8f4ec;
+}
+
+/* CENTERED SECTION HEADINGS WITH A SMALL GOLD LABEL ABOVE THEM */
+.service-page .svc-heading {
+    margin-bottom: 34px;
+    text-align: center;
+}
+
+.service-page .svc-kicker {
+    margin-bottom: 4px;
+    color: #b7812e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.service-page .svc-section h2 {
+    margin-bottom: 10px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+}
+
+/* AUTO LEFT/RIGHT MARGINS CENTER THE GOLD LINE UNDER THE HEADING */
+.service-page .svc-heading .gold-rule {
+    margin: 0 auto;
+}
+
+
+/* SERVICE CARDS: 3 PER ROW */
+.service-page .svc-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-page .svc-card {
+    padding: 30px 26px;
+    border-top: 4px solid goldenrod;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 14px rgba(17, 26, 43, .06);
+    transition: 0.3s;
+}
+
+/* HOVER LIFTS THE CARD UP AND DEEPENS THE SHADOW */
+.service-page .svc-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 26px rgba(17, 26, 43, .15);
+}
+
+/* ROUND ICON, SAME STYLE AS THE TEAM PAGE SOCIAL MEDIA BUTTONS.
+   line-height EQUAL TO THE HEIGHT CENTERS THE ICON VERTICALLY */
+.service-page .svc-icon {
+    display: inline-block;
+    width: 56px;
+    height: 56px;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    background-color: #111a2b;
+    color: goldenrod;
+    font-size: 24px;
+    line-height: 56px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+/* HOVERING THE CARD SWAPS THE ICON'S COLOURS */
+.service-page .svc-card:hover .svc-icon {
+    background-color: goldenrod;
+    color: #111a2b;
+}
+
+.service-page .svc-card h3 {
+    margin-bottom: 8px;
+    color: #111a2b;
+    font-size: 19px;
+}
+
+.service-page .svc-card p {
+    margin-bottom: 0;
+    color: #4a5163;
+    font-size: 14px;
+}
+
+
+/* FEES TABLE: border-collapse JOINS THE CELL BORDERS INTO SINGLE LINES */
+.service-page .svc-table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.service-page .svc-table caption {
+    margin-bottom: 10px;
+    color: #6b7180;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* HEADER ROW IN NAVY AND GOLD */
+.service-page .svc-table th {
+    padding: 14px 18px;
+    background-color: #111a2b;
+    color: goldenrod;
+    text-align: left;
+    letter-spacing: 1px;
+}
+
+.service-page .svc-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e8e4dc;
+}
+
+/* HOVER HIGHLIGHTS THE WHOLE ROW */
+.service-page .svc-table tr:hover td {
+    background-color: #f3e5c4;
+}
+
+.service-page .svc-table td.svc-table-note {
+    border-bottom: 0;
+    color: #6b7180;
+    font-size: 13px;
+    font-weight: normal;
+    text-align: center;
+}
+
+
+/* FEE ESTIMATOR: TEXT ON THE LEFT, FORM ON THE RIGHT */
+.service-page .svc-estimator {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-page .svc-estimator-text h2 {
+    color: goldenrod;
+}
+
+.service-page .svc-estimator-text .gold-rule {
+    margin-bottom: 16px;
+}
+
+.service-page .svc-estimator-text p {
+    max-width: 440px;
+    color: #d5d8df;
+}
+
+.service-page .svc-form {
+    padding: 30px;
+    border: 1px solid rgba(218, 165, 32, .4);
+    border-radius: 14px;
+    background-color: #1a2540;
+}
+
+/* display: block PUTS EACH LABEL ON ITS OWN LINE ABOVE ITS BOX */
+.service-page .svc-form label {
+    display: block;
+    margin-bottom: 6px;
+    color: #f8f4ec;
+    font-size: 14px;
+}
+
+.service-page .svc-input {
+    width: 100%;
+    margin-bottom: 18px;
+    padding: 12px;
+    border: 1px solid #3a4560;
+    border-radius: 8px;
+    background-color: #f8f4ec;
+    color: #111a2b;
+    font-size: 15px;
+}
+
+/* SAME ROUNDED GOLD STYLE AS THE HOME PAGE "EXPLORE" BUTTON */
+.service-page .svc-button {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid goldenrod;
+    border-radius: 50px;
+    background-color: goldenrod;
+    color: #111a2b;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-page .svc-button:hover {
+    background-color: transparent;
+    color: goldenrod;
+}
+
+/* RESULT BOX STARTS HIDDEN, ee_services.js CHANGES IT TO display: block */
+.service-page .svc-result {
+    display: none;
+    margin-top: 20px;
+    padding: 16px 18px;
+    border-left: 4px solid goldenrod;
+    border-radius: 6px;
+    background-color: #111a2b;
+    color: #f8f4ec;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.service-page .svc-result strong {
+    color: goldenrod;
+    font-size: 18px;
+}
+
+
+/* PROCESS STEPS: 4 PER ROW. decimal-leading-zero NUMBERS THEM 01, 02, 03, 04
+   AND list-style-position: inside KEEPS THE NUMBER INSIDE EACH WHITE BOX */
+.service-page .svc-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1100px;
+    margin: 0 auto;
+    list-style-type: decimal-leading-zero;
+    list-style-position: inside;
+}
+
+/* THE NUMBER TAKES THE <li>'s FONT, SO THE <li> IS SET BIG, GOLD AND SERIF */
+.service-page .svc-steps li {
+    display: list-item;
+    padding: 26px 22px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: goldenrod;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+/* ...THEN THE TEXT INSIDE IS SET BACK TO NORMAL */
+.service-page .svc-steps h3 {
+    display: block;
+    margin: 10px 0 6px;
+    color: #111a2b;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.service-page .svc-steps p {
+    margin-bottom: 0;
+    color: #4a5163;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+
+/* FAQ */
+.service-page .svc-faq {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.service-page .faq-item {
+    border-bottom: 1px solid #e8e4dc;
+}
+
+/* QUESTIONS ARE BUTTONS WITH THE NORMAL BUTTON LOOK REMOVED.
+   space-between PUSHES THE +/- SIGN TO THE RIGHT */
+.service-page .faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 18px 4px;
+    border: 0;
+    background-color: transparent;
+    color: #111a2b;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+.service-page .faq-question:hover {
+    color: #b7812e;
+}
+
+.service-page .faq-question span {
+    color: goldenrod;
+    font-size: 24px;
+}
+
+/* ANSWERS START HIDDEN, toggleAnswer() IN ee_services.js SHOWS THEM */
+.service-page .faq-answer {
+    display: none;
+    padding: 0 4px 18px;
+    color: #4a5163;
+    font-size: 15px;
+}
+
+
+/* CALL TO ACTION: GOLD BANNER WITH A NAVY BUTTON */
+.service-page .svc-cta {
+    padding: 56px 8%;
+    background-color: goldenrod;
+    color: #111a2b;
+    text-align: center;
+}
+
+.service-page .svc-cta h2 {
+    margin-bottom: 8px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 32px;
+}
+
+.service-page .svc-cta p {
+    margin-bottom: 24px;
+    font-size: 16px;
+}
+
+.service-page .svc-cta a {
+    display: inline-block;
+    padding: 14px 44px;
+    border: 2px solid #111a2b;
+    border-radius: 50px;
+    background-color: #111a2b;
+    color: goldenrod;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* HOVER TURNS THE BUTTON INTO A NAVY OUTLINE */
+.service-page .svc-cta a:hover {
+    background-color: transparent;
+    color: #111a2b;
+}
+
+
+.service-page .svc-footer {
+    padding: 20px;
+    background-color: #111a2b;
+    color: #d5c6a5;
+    font-size: 13px;
+    text-align: center;
+}
+
+.service-page .svc-footer p {
+    margin: 0;
+}
+
+
+/* TABLETS: HERO AND ESTIMATOR STACK INTO ONE COLUMN, CARDS AND STEPS GO 2 PER ROW */
+@media (max-width:850px) {
+    .service-page .svc-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .service-page .svc-hero-text {
+        padding: 44px 8%;
+    }
+
+    .service-page .svc-hero-image img {
+        height: 260px;
+    }
+
+    .service-page .svc-grid,
+    .service-page .svc-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .service-page .svc-estimator {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+}
+
+/* PHONES: ONE CARD PER ROW AND A SMALLER TABLE SO IT FITS */
+@media (max-width:600px) {
+    .service-page .svc-section {
+        padding: 44px 20px;
+    }
+
+    .service-page .svc-grid,
+    .service-page .svc-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .service-page .svc-table {
+        font-size: 13px;
+    }
+
+    .service-page .svc-table th,
+    .service-page .svc-table td {
+        padding: 10px 8px;
+    }
+}
+
+/* PROPERTIES SCROLLER */
+.property-scroll {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0 30px;
+    scroll-behavior: smooth;
+}
+
+.property-scroll::-webkit-scrollbar {
+    height: 10px;
+}
+
+.property-scroll::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 20px;
+}
+
+.property-scroll::-webkit-scrollbar-thumb {
+    background: goldenrod;
+    border-radius: 20px;
+}
+
+.property-scroll .commitment-card {
+    width: 340px;
+    flex-shrink: 0;
+}
+
+.property-scroll .commitment-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.property-scroll .commitment-card strong {
+    color: #b7812e;
+}
+
+.property-scroll .commitment-card:hover {
+    transform: translateY(-5px);
+    transition: .3s;
+}

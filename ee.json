@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Test",
+    "email": "test@email.com",
+    "comment": "Hi I want to inquire about his location.",
+    "date": "11/28/2026, 12:36:23 PM"
+  },
+  {
+    "name": "Mike Luo",
+    "email": "mike.luo@yahoo.com",
+    "comment": "Hello what's up",
+    "date": "11/28/2026, 12:36:45 PM"
+  },
+  {
+    "name": "random",
+    "email": "random@test.com",
+    "comment": "Wow love this property",
+    "date": "11/28/2026, 12:37:01 PM"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane@yahoo.com",
+    "comment": "Wow love the downtown area",
+    "date": "11/28/2026, 7:58:02 PM"
+  },
+  {
+    "name": "Matt",
+    "email": "mathew@yahoo.com",
+    "comment": "This is just brilliant",
+    "date": "11/28/2026, 7:58:30 PM"
+  },
+  {
+    "name": "New Name",
+    "email": "new.name@yahoo.com",
+    "comment": "How much is the third property to the left of the palm",
+    "date": "11/28/2026, 8:04:54 PM"
+  },
+  {
+    "name": "Waseem",
+    "email": "waseem@yahoo.com",
+    "comment": "Hi I would love to learn about the JVC property.",
+    "date": "12/5/2026, 10:15:22 AM"
+  }
+]

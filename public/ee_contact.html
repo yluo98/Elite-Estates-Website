@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <title>Contact Elite Estates</title>
+    <link rel="stylesheet" href="ee.css">
+</head>
+
+<body class="about-page">
+    <!-- LOGO AND NAVIGATION BAR -->
+    <header class="about-header">
+        <!-- CLICKABLE LOGO CAN RETURN USER TO HOME PAGE -->
+        <a href="ee_home.html" class="about-brand">
+            <img class="about-logo" src="assets/ee_logo.png" alt="Elite Estates logo">
+            <span class="brand-name">
+                Elite Estates
+                <small>Real Estate</small>
+            </span>
+        </a>
+        <!-- NAVIGATION BAR FOR DIFFERENT PAGES -->
+        <nav>
+            <a href="ee_about.html">ABOUT US</a>
+            <a href="ee_service.html">SERVICES</a>
+            <a href="ee_team.html">TEAM MEMBERS</a>
+            <a href="ee_contact.html" aria-current="page">CONTACT US</a>
+            <a href="ee_property.html">PROPERTIES</a>
+        </nav>
+    </header>
+    <!-- CONTACT US SECTION -->
+    <main>
+        <!-- CONTACT US SECTION BANNER -->
+        <section class="about-hero">
+            <div class="about-hero-inner">
+                <p class="about-kicker">
+                    Contact Us
+                    <span></span>
+                </p>
+                <h1>Get In Touch</h1>
+                <p>
+                    Have a real estate related question?
+                    Leave us a message and browse our
+                    community message board below.
+                </p>
+            </div>
+        </section>
+        <!-- CONTACT FORM -->
+        <section class="content-width">
+            <div class="history-panel">
+                <div class="history-intro">
+                    <h2>We would love to hear from you!</h2>
+                    <span class="gold-rule"></span>
+                    <p>
+                        Send us a message and post to community board.
+                    </p>
+                </div>
+                <div>
+                    <form id="contactForm">
+                        <p>Name</p>
+                        <input type="text" id="name" placeholder="John R. Estates" required>
+                        <br><br>
+                        <p>Email</p>
+                        <input type="email" id="email" placeholder="john.estates@email.com"
+                            pattern="[a-z0-9._%+\-]+@[a-z0-9.\-]+\.[a-z]{2,}$" required>
+                        <br><br>
+                        <p>Message</p>
+                        <textarea id="comment"
+                            placeholder="Hi my name is John. I'm interested in this estate located in..." 
+                            required></textarea>
+                        <br><br>
+                        <button type="submit">Post / Submit Message</button>
+                    </form>
+                    <p id="status"></p>
+                </div>
+            </div>
+        </section>
+        <!-- PUBLIC MESSAGE BOARD -->
+        <section class="content-width">
+            <div class="commitments-heading">
+                <h2>Community Message Board</h2>
+                <span class="gold-rule"></span>
+            </div>
+            <div id="messageBoard" class="commitments">
+            </div>
+        </section>
+    </main>
+    <!-- CALL FOR CONTACT FORM FUNCTION -->
+    <script src="ee_contact.js"></script>
+</body>
+
+</html>

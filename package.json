@@ -1,0 +1,16 @@
+{
+  "name": "csit128_sara_thur_8_30_group1_deliverable1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ee_contact.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
